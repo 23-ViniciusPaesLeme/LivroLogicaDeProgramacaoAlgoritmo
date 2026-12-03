@@ -1,0 +1,1 @@
+Lógica de Programação e Algoritmos com JavaScript, de Edécio Fernando Iepsen, é um livro introdutório publicado pela Novatec Editora que ensina fundamentos de programação na prática usando exemplos e exercícios em JavaScript.
